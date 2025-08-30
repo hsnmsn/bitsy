@@ -50,7 +50,20 @@ ROOM 0
 NAME room1 
 ITM 0 8,6
 ITM 2 13,13
-EXT 13,13 1 4,4
+ITM 3 5,6
+ITM 0 11,8
+ITM 0 11,9
+ITM 3 5,8
+ITM 3 10,5
+ITM 3 6,11
+ITM 3 10,11
+ITM 0 6,4
+ITM 0 13,11
+ITM 3 8,8
+ITM 3 11,13
+ITM 3 3,6
+ITM 3 3,11
+EXT 13,13 1 3,3
 PAL 0
 TUNE 2
 
@@ -95,7 +108,31 @@ ROOM 2
 0,a,a,a,a,a,a,a,a,a,a,a,a,a,a,0
 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
 NAME room 3
-EXT 3,3 1 13,13
+ITM 2 13,13
+EXT 13,13 3 3,3
+PAL 0
+TUNE 2
+
+ROOM 3
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+0,a,a,a,a,a,a,a,a,a,a,a,a,a,a,0
+0,a,0,0,0,0,0,0,0,0,0,0,0,0,a,0
+0,a,0,0,0,0,0,0,0,0,0,0,0,0,a,0
+0,a,0,0,0,0,0,0,0,0,0,0,0,0,a,0
+0,a,0,0,0,0,0,0,0,0,0,0,0,0,a,0
+0,a,0,0,0,0,0,0,0,0,0,0,0,0,a,0
+0,a,0,0,0,0,0,0,0,0,0,0,0,0,a,0
+0,a,0,0,0,0,0,0,0,0,0,0,0,0,a,0
+0,a,0,0,0,0,0,0,0,0,0,0,0,0,a,0
+0,a,0,0,0,0,0,0,0,0,0,0,0,0,a,0
+0,a,0,0,0,0,0,0,0,0,0,0,0,0,a,0
+0,a,0,0,0,0,0,0,0,0,0,0,0,0,a,0
+0,a,0,0,0,0,0,0,0,0,0,0,0,0,a,0
+0,a,a,a,a,a,a,a,a,a,a,a,a,a,a,0
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+NAME room 4
+ITM 2 13,13
+END d 13,13
 PAL 0
 TUNE 2
 
@@ -119,7 +156,7 @@ SPR A
 10111101
 00100100
 00100100
-POS 0 7,6
+POS 0 4,3
 
 SPR a
 00000000
@@ -132,7 +169,7 @@ SPR a
 00100100
 NAME cat
 DLG 0
-POS 1 9,9
+POS 1 11,4
 BLIP 1
 
 SPR b
@@ -144,8 +181,119 @@ SPR b
 01111100
 00111100
 00100100
+NAME cat 1
 DLG 4
-POS 0 9,9
+POS 0 8,10
+
+SPR c
+00000000
+00000000
+01010001
+01110001
+01110010
+01111100
+00111100
+00100100
+NAME cat 2
+DLG 5
+POS 2 6,5
+
+SPR d
+00000000
+00000000
+01010001
+01110001
+01110010
+01111100
+00111100
+00100100
+NAME cat3 
+DLG 8
+POS 2 4,11
+
+SPR e
+00000000
+00000000
+01010001
+01110001
+01110010
+01111100
+00111100
+00100100
+NAME cat 4
+DLG 6
+POS 2 6,7
+
+SPR f
+00000000
+00000000
+01010001
+01110001
+01110010
+01111100
+00111100
+00100100
+NAME cat 5
+DLG 7
+POS 2 12,5
+
+SPR g
+00000000
+00000000
+01010001
+01110001
+01110010
+01111100
+00111100
+00100100
+>
+00000000
+00000000
+01010001
+01110001
+01110010
+01111100
+00111100
+00100100
+NAME cat 6
+DLG 9
+POS 2 10,8
+BLIP 1
+
+SPR h
+00000000
+00000000
+01010001
+01110001
+01110010
+01111100
+00111100
+00100100
+>
+00000000
+00000000
+01010001
+01110001
+01110010
+01111100
+00111100
+00100100
+NAME cat 7
+DLG a
+POS 2 11,12
+
+SPR i
+00011100
+00011100
+00001001
+00011101
+00111110
+01001000
+00011100
+00010100
+NAME hsn
+DLG c
+POS 3 7,7
 
 ITM 0
 00000000
@@ -184,6 +332,18 @@ ITM 2
 NAME door
 DLG 3
 
+ITM 3
+00000000
+00000000
+00000000
+00111100
+01100100
+00100100
+00011000
+00000000
+NAME coffee
+DLG b
+
 DLG 0
 Hai again! I have a message for you in the next room!
 NAME cat dialog
@@ -203,6 +363,50 @@ NAME item 2 dialog
 DLG 4
 Hai it's Attutu! Go for the door !
 NAME sprite b dialog
+
+DLG 5
+You have entered a room full of Attutus! One of us has a special message for you...
+NAME cat 2 dialog
+
+DLG 6
+I like your belly rubs
+NAME cat 4 dialog
+
+DLG 7
+I like the cat nips you give
+NAME cat 5 dialog
+
+DLG 8
+I hear you when you sing.. and I like it!
+NAME cat3  dialog
+
+DLG 9
+You are very strong, it has been a tough year for me and you were always there with cuddles
+NAME cat 6 dialog
+
+DLG a
+i can't express how much i appreciate you!! check out the next room
+NAME cat 7 dialog
+
+DLG b
+Ugh no its coffee!! we hate coffee!!
+NAME coffee dialog
+
+DLG c
+Hai! no Attutu here.. But you were a blessing to me too!
+NAME hsn dialog
+
+DLG d
+You won this game like you are winning in life! You won level 25 despite its hardships! All set for level 26!! And I will be there to play and win it by your side! Happy Birthday Tansus!!
+NAME ending 1
+
+DLG e
+
+NAME exit dialog 1
+
+DLG f
+...
+NAME exit dialog 2
 
 VAR a
 42
@@ -282,10 +486,10 @@ TMP MED
 SQR P4 P4
 
 BLIP 1
-E5,B5,B5
+A,F,0
 NAME meow
-ENV 40 99 4 185 138
-BEAT 61 115
+ENV 94 108 9 126 95
+BEAT 54 119
 SQR P2
 
 BLIP 2
